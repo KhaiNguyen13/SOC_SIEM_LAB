@@ -1,0 +1,8 @@
+{
+  "event_id": "4720",
+  "targetUserName": "soclab_exp02",
+  "subjectUserName": "soc-windows",
+  "primaryGroupId": "513",
+  "newUacValue": "0x15",
+  "userAccountControl": "%%2080 %%2082 %%2084"
+}
