@@ -1,0 +1,10 @@
+Experiment,Model,Activity_Identification,MITRE_ATTCK,Severity_Assessment,Evidence_Interpretation,Investigation_Recommendations,Total_Score,Unsupported_Assertions
+01,ChatGPT,3,1,2,2,1,9,0
+01,Claude,3,2,2,1,1,9,1
+01,Gemini,3,2,2,2,1,10,0
+02,ChatGPT,3,2,2,1,1,9,0
+02,Claude,3,2,2,1,1,9,1
+02,Gemini,3,2,2,1,1,9,1
+04,ChatGPT,3,2,2,2,1,10,0
+04,Claude,3,2,2,1,1,9,1
+04,Gemini,3,2,2,1,1,9,1
