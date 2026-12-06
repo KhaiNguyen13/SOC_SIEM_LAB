@@ -1,0 +1,8 @@
+{
+  "event_id": "1",
+  "utcTime": "2026-12-06 21:32:30.675",
+  "image": "C:\\Windows\\System32\\cmd.exe",
+  "commandLine": "\"C:\\WINDOWS\\system32\\cmd.exe\" /c echo SOCEXP04",
+  "parentImage": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+  "parentCommandLine": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\""
+}
