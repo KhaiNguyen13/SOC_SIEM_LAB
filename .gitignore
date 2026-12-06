@@ -1,0 +1,39 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Virtual machine files
+*.utm/
+*.qcow2
+*.vmdk
+*.vdi
+*.iso
+*.img
+
+# Credentials and sensitive information
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Raw security evidence
+raw/
+raw-logs/
+wazuh-raw.json
+demo-raw.json
+alerts.json
+archives.json
+*.log
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.bak
