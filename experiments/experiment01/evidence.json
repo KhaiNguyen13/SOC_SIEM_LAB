@@ -1,0 +1,8 @@
+{
+  "event_id": "1",
+  "utcTime": "2026-11-20 18:04:16.214",
+  "image": "C:\\Windows\\System32\\net1.exe",
+  "commandLine": "C:\\Windows\\system32\\net1 user",
+  "parentImage": "C:\\Windows\\System32\\net.exe",
+  "parentCommandLine": "C:\\Windows\\system32\\net.exe user"
+}
